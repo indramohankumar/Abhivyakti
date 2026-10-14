@@ -189,7 +189,7 @@ const eventDetails = [
       "Individual participation only.",
       "Speech may be delivered in Hindi or English.",
       "Maximum time: 3-5 minutes.",
-      "The speech should be relevant to the given theme/topic.",
+      "The speech should be relevant to the given theme/topic and relevant to IKS.",
       "Participants should deliver the speech without reading a complete script.",
       "Limited cue cards may be used.",
       "Facts and references, wherever used, should be authentic.",
