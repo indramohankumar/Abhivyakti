@@ -665,19 +665,19 @@ export default function InterSchool() {
                 </h4>
                 <div className="space-y-5 text-sm text-gray-400">
                   <div>
-                    <p className="text-gold font-semibold mb-1 uppercase text-[10px] tracking-wider">Conveners</p>
-                    <p className="text-gray-200">Mr Abhishek Kumar <span className="text-gray-500 ml-1">89794 61479</span></p>
+                    <p className="text-gold font-semibold mb-1 uppercase text-[10px] tracking-wider">Convener</p>
+                    <p className="text-gray-200">Dr. Pushpender Singh <span className="text-gray-500 ml-1">98991 42233</span></p>
                   </div>
                   <div>
                     <p className="text-gold font-semibold mb-1 uppercase text-[10px] tracking-wider">Co-Conveners</p>
-                    <p className="text-gray-200">Dr Poulami <span className="text-gray-500 ml-1">7431 869 712</span></p>
-                    <p className="text-gray-200">Ms Tapsi Rana <span className="text-gray-500 ml-1">70880 43974</span></p>
-                    <p className="text-gray-200">Mr Vibhanshu <span className="text-gray-500 ml-1">81717 09548</span></p>
+                    <p className="text-gray-200">Dr Nirmesh Sharma <span className="text-gray-500 ml-1">97600 87704</span></p>
+                    <p className="text-gray-200">Dr Varsha Gupta <span className="text-gray-500 ml-1">70156 60812</span></p>
+                    <p className="text-gray-200">Dr. Mousmi Agarwal <span className="text-gray-500 ml-1">98971 93757</span></p>
                   </div>
                   <div>
                     <p className="text-gold font-semibold mb-1 uppercase text-[10px] tracking-wider">Student Coordinators</p>
-                    <p className="text-gray-200">Shivam Prakash <span className="text-gray-500 ml-1">74829 42186</span></p>
-                    <p className="text-gray-200">Archii <span className="text-gray-500 ml-1">93028 42951</span></p>
+                    <p className="text-gray-200">Dhruv Bhati <span className="text-gray-500 ml-1">79062 16206</span></p>
+                    <p className="text-gray-200">Nilbrata Das <span className="text-gray-500 ml-1">89748 94143</span></p>
                   </div>
                 </div>
               </div>
